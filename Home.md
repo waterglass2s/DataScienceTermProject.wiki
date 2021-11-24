@@ -1,0 +1,3 @@
+## 사용자가 통신사를 계속 사용할 것인지 예측하는 프로젝트
+
+![](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/9105def7-4c1c-48f9-a0d3-86acb4a9c3e7/%E1%84%89%E1%85%B3%E1%86%AF%E1%84%85%E1%85%A1%E1%84%8B%E1%85%B5%E1%84%83%E1%85%B333.jpeg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20211124%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20211124T045702Z&X-Amz-Expires=86400&X-Amz-Signature=2709f59c27689c0e7a7bf319e6c025435c2635ba0b52911011608873054619b5&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22%25E1%2584%2589%25E1%2585%25B3%25E1%2586%25AF%25E1%2584%2585%25E1%2585%25A1%25E1%2584%258B%25E1%2585%25B5%25E1%2584%2583%25E1%2585%25B333.jpeg%22&x-id=GetObject)
